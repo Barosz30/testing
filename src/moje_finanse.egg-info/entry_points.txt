@@ -1,0 +1,2 @@
+[console_scripts]
+moje-finanse = mojefinanse.main:main
