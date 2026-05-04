@@ -1,8 +1,0 @@
-pyproject.toml
-src/moje_finanse.egg-info/PKG-INFO
-src/moje_finanse.egg-info/SOURCES.txt
-src/moje_finanse.egg-info/dependency_links.txt
-src/moje_finanse.egg-info/entry_points.txt
-src/moje_finanse.egg-info/top_level.txt
-src/mojefinanse/__init__.py
-src/mojefinanse/main.py
